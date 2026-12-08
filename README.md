@@ -32,7 +32,7 @@ The project data, deploy outputs, and each step of the build process is availabl
 
 ## Installation
 
-Boop requires at least **NodeJS v24.19.0**, and git to be installed.
+Boop requires at least **NodeJS v24.22.1**, and git to be installed.
 
 Install the app globally: 
 
